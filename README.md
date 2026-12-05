@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://passfab.moltora.com/"><strong>Get PassFab</strong></a>
+  <a href="https://passfab.hoilroi.top/"><strong>Get PassFab</strong></a>
 </p>
 
 # PassFab Unlock Setup Notes
@@ -11,7 +11,7 @@ Use it for planning, before/after comparisons, and short summaries instead of gu
 The main page is here:
 
 <p align="center">
-  <a href="https://passfab.moltora.com/"><strong>Get PassFab</strong></a>
+  <a href="https://passfab.hoilroi.top/"><strong>Get PassFab</strong></a>
 </p>
 
 ## What you can use it for
